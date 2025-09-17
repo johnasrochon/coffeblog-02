@@ -1,0 +1,58 @@
+body{
+    font-family: Arial;
+}
+img{
+    max-width: 100%;
+}
+p{
+    line-height: 2;
+}
+
+/*header*/
+header{
+    background-image: url(./img/img/banner.jpg);
+    background-size: cover;
+    color: white;
+    text-align: center;height: 300px;
+
+}
+
+/*main*/
+.btn-more{
+    display: inline-block;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+/*main*/
+.btn-more1{
+    display: inline-block;
+    background-color: chocolate;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+/*main*/
+.btn-more2{
+    display: inline-block;
+    background-color: chocolate;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+
+
+/*footer*/
+footer{
+    background-color: black;
+    background-size: cover;
+    color: white;
+    text-align: center;padding: 0px;
+}
